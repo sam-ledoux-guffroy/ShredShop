@@ -9,7 +9,7 @@ public enum SkillLevel {
 		this.ajustementCm = ajustementCm;
 	}
 
-	public int tailleCm() { 
+	public int ajustementCm() { 
 		return ajustementCm;
 	}
 }

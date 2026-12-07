@@ -1,5 +1,7 @@
 package service;
 
+import exception.InvalidRiderDataException;
+
 import model.SkillLevel;
 import model.Poids;
 import model.RidingStyle;
@@ -13,11 +15,11 @@ public class CalculateurTaillePlanche {
 	public int taillePlanche(int tailleRiderCm, SkillLevel skillLevel, RidingStyle ridingStyle, int poidsKg) {
 
 		if (tailleRiderCm <= 0) {
-			throw new IllegalArgumentException("Taille invalide : " + tailleRiderCm);
+			throw new InvalidRiderDataException("Taille invalide : " + tailleRiderCm);
 		}
 		
 		if (poidsKg <= 0) {
-			throw new IllegalArgumentException("Poids invalide : " + poidsKg);
+			throw new InvalidRiderDataException("Poids invalide : " + poidsKg);
 		}
 
 		double base = tailleRiderCm * COEF_TAILLE;

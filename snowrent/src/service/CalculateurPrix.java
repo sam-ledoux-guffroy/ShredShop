@@ -1,5 +1,7 @@
 package service;
 
+import exception.InvalidRiderDataException;
+
 import java.util.List;
 import model.Equipement;
 import model.RidingStyle;
@@ -14,7 +16,7 @@ public class CalculateurPrix {
 	public double prixDeBase(List<Equipement> equipements, int jours, RidingStyle riderStyle, SkillLevel level) {
 
 		if (jours <= 0) {
-			throw new IllegalArgumentException("Durée location invalide : " + jours);
+			throw new exception.InvalidRiderDataException("Durée location invalide : " + jours);
 		}
 
 		double total = 0;
